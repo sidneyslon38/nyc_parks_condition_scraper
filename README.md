@@ -1,5 +1,5 @@
 # NYC Parks Condition Scores Scraper
-# nyc_parks_condition_scraper
+#nyc_parks_condition_scraper
 
 This is a scraper using BeautifulSoup, pulling the condition scores for each park listed on the [NYC List of Parks](https://www.nycgovparks.org/park-features/parks-list) website.
 
