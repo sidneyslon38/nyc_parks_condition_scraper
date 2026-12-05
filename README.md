@@ -10,4 +10,4 @@ Because the website will rate limit the scraper, checkpoints and 30 minute sleep
 
 Every line of code was written by a human. However, Claude Code was used to help educate on how to get around the rate limiting of the website. It was Claude's suggestion to save a checkpoint file every 100 parks, for example.
 
-The scraper is annotated with comments, so that every line is understood by users, and it can be replicated without the use of AI assistance in the future.# nyc_parks_condition_scraper
+The scraper is annotated with comments, so that every line is understood by users, and it can be replicated without the use of AI assistance in the future.
